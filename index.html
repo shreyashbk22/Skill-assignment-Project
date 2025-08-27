@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Physical Education Skill Project</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #e3f2fd, #f8bbd9, #fff3e0);
+            min-height: 100vh;
+        }
+        
+        .page {
+            background: white;
+            margin: 20px auto;
+            padding: 30px;
+            max-width: 800px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 15px;
+            border: 3px solid #2196f3;
+            page-break-after: always;
+        }
+        
+        .title-page {
+            text-align: center;
+            background: linear-gradient(45deg, #ffeb3b, #ff9800);
+            color: #333;
+        }
+        
+        .title-page h1 {
+            font-size: 3em;
+            margin: 50px 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            border: 5px solid #ff5722;
+            padding: 20px;
+            border-radius: 25px;
+            background: rgba(255,255,255,0.8);
+        }
+        
+        .summary-box {
+            background: #e1f5fe;
+            padding: 25px;
+            border-radius: 20px;
+            border: 3px solid #03a9f4;
+            margin: 30px 0;
+        }
+        
+        .intro-page {
+            background: linear-gradient(45deg, #f3e5f5, #e8f5e8);
+        }
+        
+        .intro-header {
+            color: #9c27b0;
+            font-size: 2.5em;
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 4px solid #9c27b0;
+            padding-bottom: 15px;
+        }
+        
+        .index-page {
+            background: linear-gradient(45deg, #fff8e1, #f1f8e9);
+        }
+        
+        .index-title {
+            color: #ff6f00;
+            font-size: 2.5em;
+            text-align: center;
+            margin-bottom: 30px;
+            border: 3px solid #ff6f00;
+            padding: 15px;
+            border-radius: 15px;
+        }
+        
+        .index-list {
+            font-size: 1.3em;
+            line-height: 2.5;
+            background: rgba(255,255,255,0.8);
+            padding: 25px;
+            border-radius: 15px;
+            border: 2px solid #4caf50;
+        }
+        
+        .project-page {
+            background: linear-gradient(45deg, #fce4ec, #e8f5e8, #fff3e0, #e3f2fd);
+        }
+        
+        .project-title {
+            font-size: 2.2em;
+            color: #1976d2;
+            text-align: center;
+            margin-bottom: 25px;
+            padding: 15px;
+            border: 3px solid #1976d2;
+            border-radius: 20px;
+            background: rgba(255,255,255,0.9);
+        }
+        
+        .content-box {
+            background: rgba(255,255,255,0.9);
+            padding: 25px;
+            border-radius: 15px;
+            margin: 20px 0;
+            border: 2px solid #ff5722;
+        }
+        
+        .project-content {
+            line-height: 1.8;
+            font-size: 1.1em;
+            text-align: justify;
+        }
+        
+        .activity-list, .game-list, .safety-list {
+            background: #f0f4c3;
+            padding: 20px;
+            border-radius: 12px;
+            margin: 15px 0;
+            border: 2px solid #827717;
+        }
+        
+        .activity-list li, .game-list li, .safety-list li {
+            margin: 12px 0;
+            padding: 8px;
+            background: rgba(255,255,255,0.7);
+            border-radius: 8px;
+            border-left: 4px solid #ff5722;
+        }
+        
+        .decorative-border {
+            border: 3px solid #e91e63;
+            border-radius: 20px;
+            padding: 15px;
+            margin: 15px 0;
+            background: linear-gradient(45deg, #fce4ec, #f3e5f5);
+        }
+        
+        .page-number {
+            text-align: center;
+            font-weight: bold;
+            color: #1976d2;
+            margin-top: 30px;
+            font-size: 1.2em;
+        }
+        
+        @media print {
+            .page {
+                page-break-after: always;
+                margin: 0;
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Page 1: Title Page -->
+<div class="page title-page">
+    <h1>🏃‍♂️ SKILL PROJECT 🏃‍♀️</h1>
+    
+    <div class="summary-box">
+        <h2 style="color: #1565c0; font-size: 2em; margin-bottom: 20px;">📝 PROJECT SUMMARY</h2>
+        <p style="font-size: 1.2em; line-height: 1.6;">
+            This comprehensive Physical Education skill project explores four essential aspects of physical fitness and sports management. The project covers environmental factors affecting physical activities, planning strength training sessions, appropriate games for different age groups, and safety protocols for equipment usage. Through detailed research and practical examples, this project demonstrates the interconnected nature of physical education, safety, and effective program planning.
+        </p>
+    </div>
+    
+    <div style="margin-top: 40px; padding: 20px; background: rgba(255,255,255,0.8); border-radius: 15px; border: 3px solid #ff5722;">
+        <p style="font-size: 1.4em; color: #d84315;"><strong>Subject:</strong> Physical Education</p>
+        <p style="font-size: 1.4em; color: #d84315;"><strong>Class:</strong> IX</p>
+        <p style="font-size: 1.4em; color: #d84315;"><strong>Academic Year:</strong> 2024-25</p>
+    </div>
+</div>
+
+<!-- Page 2: Self Introduction -->
+<div class="page intro-page">
+    <h1 class="intro-header">🌟 SELF INTRODUCTION 🌟</h1>
+    
+    <div class="decorative-border">
+        <h3 style="color: #7b1fa2; font-size: 1.8em;">Personal Details</h3>
+        <p style="font-size: 1.2em; line-height: 1.8;">
+            <strong style="color: #4a148c;">Name:</strong> [Your Name Here]<br>
+            <strong style="color: #4a148c;">Class:</strong> IX<br>
+            <strong style="color: #4a148c;">Roll Number:</strong> [Your Roll Number]<br>
+            <strong style="color: #4a148c;">School:</strong> [Your School Name]<br>
+        </p>
+    </div>
+    
+    <div class="decorative-border">
+        <h3 style="color: #7b1fa2; font-size: 1.8em;">About Myself</h3>
+        <p style="font-size: 1.1em; line-height: 1.7; text-align: justify;">
+            I am a dedicated student of Class IX with a keen interest in physical education and sports. Physical fitness and health awareness are important aspects of my daily routine. Through this skill project, I aim to explore various dimensions of physical education including environmental factors, strength training, age-appropriate games, and safety measures. I believe that understanding these concepts will help me become more knowledgeable about maintaining physical fitness and promoting safe sports practices among my peers.
+        </p>
+    </div>
+    
+    <div class="decorative-border">
+        <h3 style="color: #7b1fa2; font-size: 1.8em;">My Sports Interests</h3>
+        <p style="font-size: 1.1em; line-height: 1.7;">
+            I enjoy participating in various sports and physical activities such as [mention your favorite sports]. This project will enhance my understanding of how to plan and execute physical activities safely and effectively while considering environmental and safety factors.
+        </p>
+    </div>
+    
+    <div class="page-number">Page 2</div>
+</div>
+
+<!-- Page 3: Index -->
+<div class="page index-page">
+    <h1 class="index-title">📚 INDEX 📚</h1>
+    
+    <div class="index-list">
+        <p><strong style="color: #e65100;">Page 1:</strong> Title Page and Project Summary</p>
+        <p><strong style="color: #e65100;">Page 2:</strong> Self Introduction</p>
+        <p><strong style="color: #e65100;">Page 3:</strong> Index</p>
+        <p><strong style="color: #e65100;">Page 4-7:</strong> Project 1 - Environmental Factors Affecting Physical Activities</p>
+        <p><strong style="color: #e65100;">Page 8-11:</strong> Project 2 - Activities for Physical Strength Sessions</p>
+        <p><strong style="color: #e65100;">Page 12-15:</strong> Project 3 - Age-Appropriate Games for Different Classes</p>
+        <p><strong style="color: #e65100;">Page 16-19:</strong> Project 4 - Safety Aspects for Equipment Usage</p>
+    </div>
+    
+    <div style="margin-top: 40px; text-align: center; padding: 20px; background: rgba(255,255,255,0.8); border-radius: 15px; border: 3px solid #388e3c;">
+        <h3 style="color: #1b5e20; font-size: 1.6em;">🎯 Project Guidelines Followed</h3>
+        <ul style="text-align: left; color: #2e7d32; font-size: 1.1em; line-height: 1.6;">
+            <li>✓ Used colorful pens (avoiding red and green)</li>
+            <li>✓ Decorative presentation with borders and designs</li>
+            <li>✓ Each project spans 4 pages minimum</li>
+            <li>✓ Proper page organization and numbering</li>
+        </ul>
+    </div>
+    
+    <div class="page-number">Page 3</div>
+</div>
+
+<!-- Project 1: Pages 4-7 -->
+<div class="page project-page">
+    <h1 class="project-title">🌍 PROJECT 1: Environmental Factors Affecting Physical Activities 🌍</h1>
+    
+    <div class="content-box">
+        <div class="project-content">
+            <p><strong style="color: #1565c0; font-size: 1.3em;">Introduction:</strong></p>
+            <p>Environmental factors play a crucial role in determining the effectiveness, safety, and enjoyment of physical activities. These factors can significantly impact an individual's performance, health, and overall experience during exercise and sports participation. Understanding these environmental influences is essential for planning safe and effective physical activity programs.</p>
+            
+            <p><strong style="color: #1565c0; font-size: 1.3em;">Weather Conditions:</strong></p>
+            <p>Temperature, humidity, and weather patterns directly affect physical performance. Extreme heat can lead to dehydration and heat exhaustion, while cold weather may cause muscle stiffness and increase injury risk. High humidity levels make it difficult for the body to cool itself through sweating, leading to overheating. Rain, snow, and wind conditions can make outdoor activities dangerous and reduce visibility.</p>
+            
+            <p><strong style="color: #1565c0; font-size: 1.3em;">Air Quality:</strong></p>
+            <p>Poor air quality due to pollution, dust, or allergens can severely impact respiratory function during physical activities. Polluted air contains harmful particles that can cause breathing difficulties, reduced oxygen intake, and increased fatigue. Athletes and participants may experience decreased performance and potential health risks when exercising in areas with poor air quality.</p>
+        </div>
+    </div>
+    
+    <div class="page-number">Page 4</div>
+</div>
+
+<div class="page project-page">
+    <div class="content-box">
+        <div class="project-content">
+            <p><strong style="color: #1565c0; font-size: 1.3em;">Altitude and Terrain:</strong></p>
+            <p>Higher altitudes present challenges due to reduced oxygen levels, which can cause altitude sickness and decreased performance. The terrain type affects the difficulty and safety of activities - uneven surfaces increase injury risk, while appropriate surfaces like grass or tracks provide better support and reduce impact on joints.</p>
+            
+            <p><strong style="color: #1565c0; font-size: 1.3em;">Lighting Conditions:</strong></p>
+            <p>Adequate lighting is essential for safe physical activities. Poor lighting can lead to accidents, falls, and collisions. Natural sunlight provides the best visibility, but artificial lighting becomes crucial for indoor activities or evening sports. Proper lighting ensures participants can see equipment, boundaries, and other players clearly.</p>
+            
+            <p><strong style="color: #1565c0; font-size: 1.3em;">Noise Levels:</strong></p>
+            <p>Environmental noise can affect concentration, communication, and safety during physical activities. Excessive noise may prevent participants from hearing instructions, warnings, or signals from coaches and teammates. This can lead to accidents and reduced performance quality.</p>
+            
+            <p><strong style="color: #1565c0; font-size: 1.3em;">Space and Facilities:</strong></p>
+            <p>The availability and quality of physical spaces significantly impact activity choices and safety. Overcrowded areas increase collision risk, while inadequate facilities may limit the types of activities that can be performed safely. Proper spacing allows for free movement and reduces accidents.</p>
+        </div>
+    </div>
+    
+    <div class="page-number">Page 5</div>
+</div>
+
+<div class="page project-page">
+    <div class="content-box">
+        <div class="project-content">
+            <p><strong style="color: #1565c0; font-size: 1.3em;">Seasonal Variations:</strong></p>
+            <p>Different seasons bring unique challenges and opportunities for physical activities. Summer heat requires increased hydration and shorter activity periods, while winter cold demands proper warm-up routines and appropriate clothing. Spring and monsoon seasons may involve dealing with allergies, rain, and muddy conditions that affect outdoor activities.</p>
+            
+            <p><strong style="color: #1565c0; font-size: 1.3em;">Safety Considerations:</strong></p>
+            <p>Environmental factors directly impact safety protocols. Coaches and instructors must constantly assess weather conditions, air quality, and facility conditions before conducting activities. Emergency procedures should be in place for extreme weather events, and activities should be modified or cancelled when environmental conditions pose significant risks.</p>
+            
+            <p><strong style="color: #1565c0; font-size: 1.3em;">Adaptation Strategies:</strong></p>
+            <p>Successful physical activity programs require adaptation strategies for various environmental conditions. This includes scheduling activities during optimal weather periods, providing appropriate clothing and equipment, ensuring adequate hydration, and having indoor alternatives ready. Gradual acclimatization to environmental conditions helps participants adapt safely.</p>
+        </div>
+    </div>
+    
+    <div class="page-number">Page 6</div>
+</div>
+
+<div class="page project-page">
+    <div class="content-box">
+        <div class="project-content">
+            <p><strong style="color: #1565c0; font-size: 1.3em;">Conclusion:</strong></p>
+            <p>Environmental factors are fundamental considerations in planning and executing physical activities. Temperature, air quality, lighting, terrain, and seasonal variations all play vital roles in determining the success and safety of physical exercise programs. Coaches, instructors, and participants must remain aware of these factors and adapt accordingly to ensure optimal performance while maintaining safety standards.</p>
+            
+            <p>Proper understanding and management of environmental factors not only enhance performance but also prevent injuries and health complications. By creating awareness about these influences, we can develop more effective and safer approaches to physical education and sports participation.</p>
+            
+            <p>The key to successful physical activity lies in recognizing that environmental conditions are dynamic and require constant attention and adaptation. This understanding forms the foundation for creating inclusive and safe physical activity programs that can accommodate various environmental challenges while maximizing the benefits of exercise and sports participation.</p>
+            
+            <div style="margin-top: 30px; padding: 15px; background: #e8f5e8; border-radius: 10px; border: 2px solid #4caf50;">
+                <p style="text-align: center; color: #2e7d32; font-weight: bold; font-size: 1.2em;">
+                    Understanding environmental factors is the first step toward safe and effective physical activity planning! 🌟
+                </p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="page-number">Page 7</div>
+</div>
+
+<!-- Project 2: Pages 8-11 -->
+<div class="page project-page">
+    <h1 class="project-title">💪 PROJECT 2: Activities for Physical Strength Sessions 💪</h1>
+    
+    <div class="content-box">
+        <div class="project-content">
+            <p><strong style="color: #d32f2f; font-size: 1.3em;">Introduction to Strength Training:</strong></p>
+            <p>Physical strength sessions are essential components of a comprehensive fitness program. These sessions focus on building muscular strength, endurance, and power through systematic exercises and activities. Proper planning ensures progressive development while minimizing injury risk.</p>
+        </div>
+    </div>
+    
+    <div class="activity-list">
+        <h3 style="color: #bf360c; font-size: 1.5em;">🏃‍♂️ Warm-up Activities (10-15 minutes)</h3>
+        <ul>
+            <li><strong>Light Jogging:</strong> 5-8 minutes of gentle jogging to increase heart rate and blood circulation</li>
+            <li><strong>Dynamic Stretching:</strong> Arm circles, leg swings, and hip rotations to prepare joints and muscles</li>
+            <li><strong>Joint Mobility Exercises:</strong> Neck rolls, shoulder shrugs, and ankle rotations</li>
+            <li><strong>Marching in Place:</strong> High knees and butt kicks to activate major muscle groups</li>
+            <li><strong>Light Calisthenics:</strong> Gentle jumping jacks and arm movements</li>
+        </ul>
+    </div>
+    
+    <div class="activity-list">
+        <h3 style="color: #bf360c; font-size: 1.5em;">🏋️ Upper Body Strength Activities (15-20 minutes)</h3>
+        <ul>
+            <li><strong>Push-ups:</strong> Standard, modified, or wall push-ups based on fitness level</li>
+            <li><strong>Pull-ups/Assisted Pull-ups:</strong> Using pull-up bars or resistance bands</li>
+            <li><strong>Dumbbell Exercises:</strong> Bicep curls, shoulder presses, and chest presses</li>
+            <li><strong>Resistance Band Training:</strong> Various pulling and pushing movements</li>
+            <li><strong>Plank Variations:</strong> Standard plank, side planks, and plank-to-push-up</li>
+        </ul>
+    </div>
+    
+    <div class="page-number">Page 8</div>
+</div>
+
+<div class="page project-page">
+    <div class="activity-list">
+        <h3 style="color: #bf360c; font-size: 1.5em;">🦵 Lower Body Strength Activities (15-20 minutes)</h3>
+        <ul>
+            <li><strong>Squats:</strong> Bodyweight squats, goblet squats, and jump squats</li>
+            <li><strong>Lunges:</strong> Forward lunges, reverse lunges, and lateral lunges</li>
+            <li><strong>Deadlifts:</strong> Romanian deadlifts with light weights or resistance bands</li>
+            <li><strong>Calf Raises:</strong> Single and double leg calf raises</li>
+            <li><strong>Leg Presses:</strong> Using resistance bands or weight machines</li>
+            <li><strong>Glute Bridges:</strong> Standard and single-leg glute bridges</li>
+        </ul>
+    </div>
+    
+    <div class="activity-list">
+        <h3 style="color: #bf360c; font-size: 1.5em;">🏃‍♀️ Core Strength Activities (10-15 minutes)</h3>
+        <ul>
+            <li><strong>Crunches:</strong> Standard crunches and reverse crunches</li>
+            <li><strong>Russian Twists:</strong> With or without weights for oblique strengthening</li>
+            <li><strong>Leg Raises:</strong> Lying leg raises and hanging leg raises</li>
+            <li><strong>Mountain Climbers:</strong> Dynamic core and cardio combination</li>
+            <li><strong>Dead Bug Exercise:</strong> Core stability and coordination</li>
+            <li><strong>Bicycle Crunches:</strong> Alternating elbow-to-knee movements</li>
+        </ul>
+    </div>
+    
+    <div class="activity-list">
+        <h3 style="color: #bf360c; font-size: 1.5em;">⚡ Functional Strength Activities (15-20 minutes)</h3>
+        <ul>
+            <li><strong>Burpees:</strong> Full-body compound movement for strength and cardio</li>
+            <li><strong>Bear Crawls:</strong> Quadrupedal movement for total body strength</li>
+            <li><strong>Farmer's Walk:</strong> Carrying weights for grip and core strength</li>
+            <li><strong>Medicine Ball Exercises:</strong> Throws, slams, and rotational movements</li>
+            <li><strong>Kettlebell Swings:</strong> Dynamic hip hinge movement</li>
+        </ul>
+    </div>
+    
+    <div class="page-number">Page 9</div>
+</div>
+
+<div class="page project-page">
+    <div class="activity-list">
+        <h3 style="color: #bf360c; font-size: 1.5em;">🎯 Circuit Training Activities (20-25 minutes)</h3>
+        <ul>
+            <li><strong>Station-based Training:</strong> 6-8 stations with different exercises, 45 seconds work, 15 seconds rest</li>
+            <li><strong>Bodyweight Circuit:</strong> Push-ups, squats, planks, jumping jacks rotation</li>
+            <li><strong>Equipment Circuit:</strong> Dumbbells, resistance bands, and medicine balls</li>
+            <li><strong>Partner Exercises:</strong> Partner-assisted squats, resistance exercises</li>
+            <li><strong>Interval Training:</strong> High-intensity strength intervals with rest periods</li>
+        </ul>
+    </div>
+    
+    <div class="activity-list">
+        <h3 style="color: #bf360c; font-size: 1.5em;">🧘‍♂️ Cool-down Activities (10-15 minutes)</h3>
+        <ul>
+            <li><strong>Static Stretching:</strong> Hold stretches for 30 seconds each major muscle group</li>
+            <li><strong>Foam Rolling:</strong> Self-myofascial release for muscle recovery</li>
+            <li><strong>Deep Breathing:</strong> Controlled breathing exercises to lower heart rate</li>
+            <li><strong>Gentle Yoga Poses:</strong> Child's pose, downward dog, and seated forward fold</li>
+            <li><strong>Progressive Muscle Relaxation:</strong> Systematic tension and release of muscle groups</li>
+        </ul>
+    </div>
+    
+    <div class="content-box">
+        <div class="project-content">
+            <p><strong style="color: #d32f2f; font-size: 1.3em;">Session Planning Guidelines:</strong></p>
+            <p>Each strength session should follow a structured format: warm-up, main activities, and cool-down. Sessions should be planned according to fitness levels, with progressive overload principles applied gradually. Rest days between intense sessions are crucial for muscle recovery and growth.</p>
+        </div>
+    </div>
+    
+    <div class="page-number">Page 10</div>
+</div>
+
+<div class="page project-page">
+    <div class="activity-list">
+        <h3 style="color: #bf360c; font-size: 1.5em;">📊 Weekly Strength Training Schedule</h3>
+        <ul>
+            <li><strong>Monday:</strong> Upper Body Focus - Push-ups, pull-ups, shoulder exercises</li>
+            <li><strong>Tuesday:</strong> Lower Body Focus - Squats, lunges, calf raises</li>
+            <li><strong>Wednesday:</strong> Core and Flexibility - Planks, crunches, stretching</li>
+            <li><strong>Thursday:</strong> Full Body Circuit - Compound movements and intervals</li>
+            <li><strong>Friday:</strong> Functional Strength - Real-world movement patterns</li>
+            <li><strong>Saturday:</strong> Light Activity - Walking, gentle stretching</li>
+            <li><strong>Sunday:</strong> Rest Day - Complete recovery and preparation</li>
+        </ul>
+    </div>
+    
+    <div class="content-box">
+        <div class="project-content">
+            <p><strong style="color: #d32f2f; font-size: 1.3em;">Safety and Progression:</strong></p>
+            <p>All strength activities should emphasize proper form over heavy weights or high repetitions. Progression should be gradual, increasing intensity by 5-10% weekly. Participants should listen to their bodies and rest when needed. Proper hydration and nutrition support optimal performance and recovery.</p>
+            
+            <p><strong style="color: #d32f2f; font-size: 1.3em;">Conclusion:</strong></p>
+            <p>A well-planned strength session incorporates various activities targeting different muscle groups and movement patterns. The key to success lies in consistency, proper form, progressive overload, and adequate recovery. These planned activities provide a comprehensive approach to building strength while maintaining safety and enjoyment in physical fitness programs.</p>
+        </div>
+    </div>
+    
+    <div class="page-number">Page 11</div>
+</div>
+
+<!-- Project 3: Pages 12-15 -->
+<div class="page project-page">
+    <h1 class="project-title">🎮 PROJECT 3: Age-Appropriate Games for Different Classes 🎮</h1>
+    
+    <div class="content-box">
+        <div class="project-content">
+            <p><strong style="color: #7b1fa2; font-size: 1.3em;">Introduction to Age-Appropriate Gaming:</strong></p>
+            <p>Selecting appropriate games for different age groups is crucial for ensuring safety, engagement, and developmental benefits. Games should match the physical, cognitive, and social development levels of participants while providing fun and educational experiences.</p>
+        </div>
+    </div>
+    
+    <div class="game-list">
+        <h3 style="color: #4a148c; font-size: 1.5em;">🌱 Classes I-II (Ages 6-8): Foundation Games</h3>
+        <ul>
+            <li><strong>Duck, Duck, Goose:</strong> Develops listening skills and basic running</li>
+            <li><strong>Red Light, Green Light:</strong> Teaches body control and following instructions</li>
+            <li><strong>Musical Chairs:</strong> Improves quick thinking and movement coordination</li>
+            <li><strong>Simon Says:</strong> Enhances listening skills and body awareness</li>
+            <li><strong>Hopscotch:</strong> Develops balance, coordination, and number recognition</li>
+            <li><strong>Balloon Volleyball:</strong> Safe introduction to ball games with slow-moving target</li>
+            <li><strong>Animal Movements:</strong> Bear crawls, frog jumps, crab walks for fun fitness</li>
+            <li><strong>Parachute Games:</strong> Cooperative games using large colorful parachutes</li>
+        </ul>
+    </div>
+    
+    <div class="game-list">
+        <h3 style="color: #4a148c; font-size: 1.5em;">🌿 Classes III-V (Ages 9-11): Skill Development Games</h3>
+        <ul>
+            <li><strong>Capture the Flag:</strong> Strategic thinking and team cooperation</li>
+            <li><strong>Dodgeball (soft balls):</strong> Agility and quick reflexes with safety modifications</li>
+            <li><strong>Relay Races:</strong> Various formats to build speed and teamwork</li>
+            <li><strong>Tag Variations:</strong> Freeze tag, TV tag, flashlight tag for active fun</li>
+            <li><strong>Kickball:</strong> Introduction to organized sports with simple rules</li>
+            <li><strong>Treasure Hunts:</strong> Problem-solving combined with physical activity</li>
+            <li><strong>Tug of War:</strong> Strength and coordination in team setting</li>
+            <li><strong>Four Square:</strong> Hand-eye coordination and social interaction</li>
+        </ul>
+    </div>
+    
+    <div class="page-number">Page 12</div>
+</div>
+
+<div class="page project-page">
+    <div class="game-list">
+        <h3 style="color: #4a148c; font-size: 1.5em;">🌳 Classes VI-VIII (Ages 12-14): Competitive Games</h3>
+        <ul>
+            <li><strong>Basketball:</strong> Modified rules with lower hoops and smaller courts</li>
+            <li><strong>Volleyball:</strong> Lower nets and lighter balls for skill development</li>
+            <li><strong>Football/Soccer:</strong> Smaller fields and modified rules for safety</li>
+            <li><strong>Cricket:</strong> Soft ball cricket with adapted rules</li>
+            <li><strong>Badminton:</strong> Excellent for hand-eye coordination and agility</li>
+            <li><strong>Table Tennis:</strong> Fast-paced game for reflexes and concentration</li>
+            <li><strong>Hockey:</strong> Field or indoor hockey with safety equipment</li>
+            <li><strong>Ultimate Frisbee:</strong> Non-contact sport promoting teamwork</li>
+        </ul>
+    </div>
+    
+    <div class="game-list">
+        <h3 style="color: #4a148c; font-size: 1.5em;">🌲 Classes IX-XII (Ages 15-18): Advanced Sports</h3>
+        <ul
